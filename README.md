@@ -8,7 +8,7 @@ AI/ML engineer in Hubli, Karnataka, India, building GenAI, LLM and computer visi
 
 ### Now
 
-- AI/ML Engineer at **Abhyudyaya Techno Solutions** (June 2025 – present)
+- AI/ML Engineer at **Abhyudyaya Techno Solutions** (June 2025 – Nov 2026)
 - Open to AI/ML roles
 
 ### Skills
