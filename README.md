@@ -4,7 +4,7 @@
 
 AI/ML engineer in Hubli, Karnataka, India, building GenAI, LLM and computer vision systems: RAG assistants, vision-language document understanding and real-time video analysis. I focus on making models fast on real hardware and shipping them as FastAPI services.
 
-**Portfolio:** [zayedmakandar.com](https://zayedmakandar.com) · **LinkedIn:** [Zayed Makandar](https://www.linkedin.com/in/zayed-makandar-642536422/) · **Email:** [zayedmakandar03@gmail.com](mailto:zayedmakandar03@gmail.com)
+**Portfolio:** [zayedmakandar.com](https://zayedmakandar.com) · **LinkedIn:** [Zayed Makandar](https://www.linkedin.com/in/zayed-makandar/) · **Email:** [zayedmakandar03@gmail.com](mailto:zayedmakandar03@gmail.com)
 
 ### Now
 
